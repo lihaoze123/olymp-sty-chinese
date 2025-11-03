@@ -1,4 +1,4 @@
-\documentclass[12pt,a4paper,oneside]{article}
+\documentclass[12pt,a4paper,oneside]{ctexart}
 \usepackage[chinese]{olymp}
 \usepackage{graphicx}
 \usepackage{amsmath}
@@ -8,15 +8,41 @@
 \usepackage{epigraph}
 \usepackage{wrapfig} % for having text alongside pictures
 \usepackage{verbatim}
-\usepackage{ctex}
 \usepackage{indentfirst}
 \usepackage[table,xcdraw]{xcolor}
+\usepackage{booktabs}
 \setlength{\parindent}{2em}
 
-\begin{document}
-\contest
-{Contest}{}{}
+\title{\vspace{4cm} \heiti 黄淮学院程序设计社招新赛 \\ 试题册}
+\author{\kaishu 黄淮学院程序设计社}
+\date{\today}
 
-\input problems/A.tex
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+\setcounter{page}{0}
+
+\vspace{4cm}
+
+\begin{center}
+    \begin{tabular}{cc}
+        \toprule
+        题号 & 题目名 \\
+        \midrule
+        A & A + B Problem \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+
+\clearpage
+
+\contest
+{黄淮学院程序设计社招新赛}%
+{黄淮学院}%
+{2025 年 11 月 4 日}%
+
+\graphicspath{{problems/A/}}
+\import{problems/A/}{problem.tex}
 
 \end{document}
