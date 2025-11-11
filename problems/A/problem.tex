@@ -1,24 +1,22 @@
-\begin{problem}{A + B Problem}{标准输入}{标准输出}{1 s}{256 MB}
+\begin{problem}{判断正数/负数}{标准输入}{标准输出}{1 s}{128 MB}
 
-给定两个整数 $a$ 和 $b$，求 $a + b$ 的值。
+
+用户输入一个数字，判断该数字是正数还是负数或是零。
 
 \InputFile
-输入两个整数 $a$ 和 $b$。
+
+输入一个数字 $a$（$-100\text{亿}<a<10\text{亿}$）。
 
 \OutputFile
-输出 $a + b$ 的值。
+
+当为正数输出 \texttt{positive number}，当为负数时输出 \texttt{negative number}，当为 $0$ 时输出 \texttt{zero}。
 
 \Example
 
 \begin{example}
-\exmpfile{example.01}{example.01.a}%
+    \exmp{121}{positive number}%
+    \exmp{-999}{negative number}%
+    \exmp{0}{zero}%
 \end{example}
-
-\Constraints
-$0 \leq a, b \leq 10^9$
-
-\Explanations
-在示例 1 中：
-输入 $1$ 和 $2$，输出 $3$。
 
 \end{problem}

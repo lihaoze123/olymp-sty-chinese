@@ -1,0 +1,57 @@
+\begin{problem}{整数转罗马数字}{标准输入}{标准输出}{1 s}{128 MB}
+
+
+
+罗马数字包含以下七种字符：\texttt{I}，\texttt{V}，\texttt{X}，\texttt{L}，\texttt{C}，\texttt{D} 和 \texttt{M}。
+
+\begin{center}
+\begin{tabular}{|c|c|}
+\hline
+{\heiti 字符} & {\heiti 数值} \\
+\hline
+I & 1 \\
+V & 5 \\
+X & 10 \\
+L & 50 \\
+C & 100 \\
+D & 500 \\
+M & 1000 \\
+\hline
+\end{tabular}
+\end{center}
+
+例如，罗马数字 $2$ 写做 \texttt{II}，即为两个并列的 $1$。$12$ 写做 \texttt{XII}，即为 \texttt{X} + \texttt{II}。$27$ 写做 \texttt{XXVII}，即为 \texttt{XX} + \texttt{V} + \texttt{II}。
+
+通常情况下，罗马数字中小的数字在大的数字的右边。但也存在特例，例如 $4$ 不写做 \texttt{IIII}，而是 \texttt{IV}。数字 $1$ 在数字 $5$ 的左边，所表示的数等于大数 $5$ 减小数 $1$ 得到的数值 $4$。同样地，数字 $9$ 表示为 \texttt{IX}。这个特殊的规则只适用于以下六种情况：
+\begin{itemize}
+    \item \texttt{I} 可以放在 \texttt{V} ($5$) 和 \texttt{X} ($10$) 的左边，来表示 $4$ 和 $9$。
+    \item \texttt{X} 可以放在 \texttt{L} ($50$) 和 \texttt{C} ($100$) 的左边，来表示 $40$ 和 $90$。
+    \item \texttt{C} 可以放在 \texttt{D} ($500$) 和 \texttt{M} ($1000$) 的左边，来表示 $400$ 和 $900$。
+\end{itemize}
+
+给你一个整数，将其转为罗马数字。
+
+该题数据量有点大，请耐心等待或者先看下一道题。
+
+\InputFile
+
+一个整数。
+
+\OutputFile
+
+一个字符串，表示对应的罗马数字。
+
+\Example
+
+\begin{example}
+    \exmp{3}{III}%
+    \exmp{58}{LVIII}%
+    \exmp{1994}{MCMXCIV}%
+\end{example}
+
+\Constraints
+\begin{itemize}
+    \item $1 \leq num \leq 3999$
+\end{itemize}
+
+\end{problem}

@@ -1,0 +1,34 @@
+\begin{problem}{最长回文字符}{标准输入}{标准输出}{1 s}{128 MB}
+
+
+
+给定一个包含大写字母和小写字母的字符串 $s$，返回通过这些字母构造成的{\heiti 最长的回文串}。
+
+在构造过程中，请注意{\heiti 区分大小写}。比如 \texttt{Aa} 不能当做一个回文字符串。
+
+\InputFile
+
+输入一个只含有大小写字母的字符串。
+
+\OutputFile
+
+输出最长回文串的长度。
+
+\Example
+
+\begin{example}
+    \exmp{abccccdd}{7}%
+    \exmp{a}{1}%
+    \exmp{aaaaaccc}{7}%
+\end{example}
+
+\Constraints
+\begin{itemize}
+    \item $1 \leq s.length \leq 2000$
+    \item $s$ 只由小写和/或大写英文字母组成
+\end{itemize}
+
+\Note
+对于样例 $1$，我们可以构造的最长的回文串是 \texttt{dccaccd}，它的长度是 $7$。
+
+\end{problem}

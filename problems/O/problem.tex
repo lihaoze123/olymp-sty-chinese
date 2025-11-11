@@ -1,0 +1,38 @@
+\begin{problem}{越狱}{标准输入}{标准输出}{1 s}{128 MB}
+
+
+
+监狱有连续编号为 1 到 $n$ 的 $n$ 个房间，每个房间关押一个犯人。
+
+有 $m$ 种宗教，每个犯人可能信仰其中一种。
+
+不存在没有信仰的犯人。
+
+如果相邻房间的犯人信仰的宗教相同，就可能发生越狱。
+
+求有多少种状态可能发生越狱。
+
+\InputFile
+
+共一行，包含两个整数 $m$ 和 $n$。
+
+\OutputFile
+
+可能越狱的状态数，对 $100003$ 取余。
+
+\Example
+
+\begin{example}
+\exmp{2 3}{6}%
+\end{example}
+
+\Constraints
+\begin{itemize}
+    \item $1 \leq m \leq 10^8$
+    \item $1 \leq n \leq 10^{12}$
+\end{itemize}
+
+\Note
+所有可能的 $6$ 种状态为：$(\texttt{000})(\texttt{001})(\texttt{011})(\texttt{100})(\texttt{110})(\texttt{111})$。
+
+\end{problem}

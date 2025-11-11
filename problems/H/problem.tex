@@ -1,0 +1,33 @@
+\begin{problem}{找不同}{标准输入}{标准输出}{1 s}{128 MB}
+
+
+
+给定两个字符串 $s$ 和 $t$，它们只包含小写字母。
+
+字符串 $t$ 由字符串 $s$ 随机重排，然后在随机位置添加一个字母。
+
+请找出在 $t$ 中被添加的字母。
+
+\InputFile
+
+输入一行，包含两个用空格分隔的字符串 $s$ 和 $t$。
+
+\OutputFile
+
+输出单个字母，即被添加的字母。
+
+\Example
+
+\begin{example}
+    \exmp{abcd acdbe}{e}%
+    \exmp{a aa}{a}%
+\end{example}
+
+\Constraints
+\begin{itemize}
+    \item $0 \leq s.length \leq 1000$
+    \item $t.length == s.length + 1$
+    \item $s$ 和 $t$ 只包含小写字母
+\end{itemize}
+
+\end{problem}
