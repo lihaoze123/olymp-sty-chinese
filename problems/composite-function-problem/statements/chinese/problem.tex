@@ -1,0 +1,39 @@
+\begin{problem}{复合函数问题}{标准输入}{标准输出}{1 s}{256 MB}
+
+一个双射函数 $f: A \rightarrow B$ 可以被直观地理解为在两个集合 $A, B$ 之间的\textbf{一一对应} 的关系。
+
+对于函数 $f: \{ 1, 2, \dots, n \} \rightarrow \{ 1, 2, \dots, n \}$，我们定义 $f_k: \{ 1, 2, \dots, n \} \rightarrow \{ 1, 2, \dots, n \}$ 为：
+
+\begin{itemize}
+    \item $f_1 = f$。
+    \item $f_k = f \circ f_{k - 1}$。
+\end{itemize}
+
+例如，$f_4(1) = f(f(f(f(1))))$。
+
+给定两个大小为 $n \ (1 \le n \le 10^6)$ 的集合 $a, b$，其中 $a_i, b_i \in \{ 1, 2, \dots n \}$，表示 $f(a_i) = b_i$。
+
+请你求对于长度为 $m \ (1 \le m \le 10^6)$ 的序列 $c$，其中 $c_i \in \{ 1, 2, \dots, n \}$，对其上的元素作用 $k \ (1 \le k \le 10^6)$ 次 $f(x)$ 函数后得到的序列。
+
+换句话说，请你求出 $f_k (c_1), f_k (c_2), \dots, f_k (c_m)$。
+
+\InputFile
+第一行包括三个正整数 $n, m, k$，其中 $n$ 表示集合 $a$ 和集合 $b$ 的大小，$m$ 表示序列 $c$ 的长度，$k$ 表示作用 $f(x)$ 函数的次数。
+
+第二行包括 $n$ 个正整数 $a_i$。
+
+第三行包括 $n$ 个正整数 $b_i$。
+
+第四行包括 $m$ 个正整数 $c_i$。
+
+\OutputFile
+输出一行 $m$ 个正整数 $f_k (c_1), f_k (c_2), \dots, f_k (c_m)$。
+
+\Example
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\end{example}
+
+\end{problem}
+

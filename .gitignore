@@ -26,3 +26,22 @@
 *.pdf
 
 .latexmk/
+
+*.bat
+*.sh
+*.xml
+*.json
+*.mu
+*.cpp
+*.exe
+tags
+
+tutorials.tex
+chinese/olymp.sty
+files/
+scripts/
+solutions/
+statement-sections/
+tests/
+.html/
+

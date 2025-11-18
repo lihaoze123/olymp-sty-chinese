@@ -1,0 +1,26 @@
+\begin{problem}{不含刻度的容器}{标准输入}{标准输出}{1 s}{256 MB}
+
+有两个不含刻度的容器容量分别为 $n$ 升和 $m$ 升。假设有充足的水，请你求出要量出 $1$ 到 $n + m$ 升的水，需要进行最少几次倒水操作次数，或报告无法量出。
+
+\InputFile
+输入包括一行两个整数 $n, m \ (0 \le n, m \le 1000)$ 表示容器的容量。
+
+
+\OutputFile
+输出一行 $n + m$ 个整数，表示最小的倒水次数，如果不能量出则输出 $-1$。
+
+
+\Examples
+
+\begin{example}
+\exmpfile{example.01}{example.01.a}%
+\exmpfile{example.02}{example.02.a}%
+\end{example}
+
+\Note
+对于样例 $1$，只能装满第二个容器。
+
+对于样例 $2$ 中要量出体积为 $1$ 升的水，一个可能的容器内水的体积的变化序列为： $(0, 0) \rightarrow (3, 0) \rightarrow (0, 3) \rightarrow (3, 3) \rightarrow (1, 5)$
+
+\end{problem}
+
